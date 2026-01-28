@@ -53,8 +53,8 @@ Settings:
 - Interface binding: LAN
 - Traps: disabled
 
-📸 Screenshot:
-- pfSense SNMP Daemon configuration page showing enabled settings
+<img width="598" height="275" alt="image" src="https://github.com/user-attachments/assets/74e68f87-83c4-4b6b-a5aa-9e319da067b0" />
+<img width="585" height="274" alt="image" src="https://github.com/user-attachments/assets/0506f2ad-8359-4932-86a4-10c7e65fffdb" />
 
 ---
 
@@ -62,8 +62,6 @@ Settings:
 - Apply configuration changes
 - Restart SNMP daemon from pfSense services menu
 
-📸 Screenshot:
-- SNMP service restart confirmation
 
 ---
 
@@ -76,8 +74,7 @@ Settings:
 - Disable root SSH login
 - Manage via SSH from MGMT01
 
-📸 Screenshot:
-- nmon01 network configuration / hostname
+<img width="337" height="293" alt="image" src="https://github.com/user-attachments/assets/683f3b84-0caa-460f-9404-edcb4c7aa9e2" />
 
 ---
 
@@ -88,10 +85,6 @@ Command:
 ```bash
 sudo yum install net-snmp-utils
 ````
-
-📸 Screenshot:
-
-* Successful SNMP utilities installation
 
 ---
 
@@ -115,10 +108,9 @@ Observed:
 * sysContact
 * sysUpTime
 
-📸 Screenshot:
+<img width="202" height="65" alt="image" src="https://github.com/user-attachments/assets/170184a2-2fb8-432b-8002-1ba1bfd97cfc" />
 
-* nslookup output
-* snmpwalk output showing fw01 system values
+
 
 ---
 
@@ -131,10 +123,6 @@ Command:
 ```bash
 sudo yum install net-snmp net-snmp-utils
 ```
-
-📸 Screenshot:
-
-* SNMP packages installed on web01
 
 ---
 
@@ -154,9 +142,7 @@ syslocation Lab
 syscontact root@localhost
 ```
 
-📸 Screenshot:
-
-* `/etc/snmp/snmpd.conf` with final configuration
+<img width="308" height="158" alt="image" src="https://github.com/user-attachments/assets/b38870c4-c86f-4da8-9bad-815e8b3874d2" />
 
 ---
 
@@ -173,12 +159,7 @@ sudo systemctl enable --now snmpd
 sudo firewall-cmd --add-service=snmp --permanent
 sudo firewall-cmd --reload
 ```
-
-📸 Screenshot:
-
-* snmpd service running
-* firewall SNMP rule enabled
-
+<img width="485" height="142" alt="image" src="https://github.com/user-attachments/assets/c2747909-1e40-4d46-939b-26b34f81c3b6" />
 ---
 
 ## Deliverable 2 – Query web01 from nmon01
@@ -193,10 +174,6 @@ nslookup 10.0.5.200
 snmpwalk -Os -c SYS265 -v2c web01-bran system
 ```
 
-📸 Screenshot:
-
-* nslookup output
-* snmpwalk output from web01
 
 ---
 
@@ -209,9 +186,7 @@ Tool:
 
 * Server Manager (from MGMT01)
 
-📸 Screenshot:
-
-* Windows Features showing SNMP Service installed
+<img width="392" height="278" alt="image" src="https://github.com/user-attachments/assets/13141263-0470-4d1b-8a4c-10b9c34a30ea" />
 
 ---
 
@@ -227,9 +202,6 @@ Command:
 Set-NetFirewallRule -DisplayGroup "Remote Event Log Management" -Enabled True
 ```
 
-📸 Screenshot:
-
-* PowerShell command enabling firewall rules
 
 ---
 
@@ -245,9 +217,7 @@ Settings:
 * Rights: READ ONLY
 * Accepted hosts: nmon01
 
-📸 Screenshot:
-
-* SNMP Service Security Properties window
+<img width="200" height="239" alt="image" src="https://github.com/user-attachments/assets/0ebb02da-ea3b-42ad-a16e-d2b642fde14e" />
 
 ---
 
@@ -256,9 +226,7 @@ Settings:
 * Apply configuration changes
 * Restart SNMP service
 
-📸 Screenshot:
-
-* SNMP service restarted on ad01
+<img width="313" height="196" alt="image" src="https://github.com/user-attachments/assets/c5f80c3a-741a-4b2b-9ed2-ff7a12cb8a40" />
 
 ---
 
@@ -279,10 +247,9 @@ Observed:
 
 * 11,843 SNMP values returned
 
-📸 Screenshot:
 
-* SNMP line count
-* SNMP system output
+<img width="358" height="36" alt="image" src="https://github.com/user-attachments/assets/2b58b03b-47ec-4e6a-8ba3-349422ae6d8d" />
+<img width="614" height="88" alt="image" src="https://github.com/user-attachments/assets/8e846df1-0bd5-46da-bd5a-0acc704e78c3" />
 
 ---
 
@@ -313,9 +280,7 @@ Observed:
 C="SYS265"
 ```
 
-📸 Screenshot:
-
-* tcpdump output showing clear-text community string
+<img width="407" height="125" alt="image" src="https://github.com/user-attachments/assets/8bb7990a-cc84-4a19-9e3f-0ccd16bc9740" />
 
 ---
 
